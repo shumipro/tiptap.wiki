@@ -1,4 +1,3 @@
-
 # top
 
 topページ表示時のAPIというかpreloadデータかな？
