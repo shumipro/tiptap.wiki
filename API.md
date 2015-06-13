@@ -1,4 +1,5 @@
-## top
+
+# top
 
 topページ表示時のAPIというかpreloadデータかな？
 
@@ -23,7 +24,7 @@ example:
 }
 ```
 
-## /performer/:id
+# /performer/:id
 
 ### Request
 
