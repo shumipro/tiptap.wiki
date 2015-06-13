@@ -2,14 +2,18 @@
 
 topページ表示時のAPIというかpreloadデータかな？
 
-#### URL
+### URL
 
 GET: `/`
 
-#### Response
+### Request
+
+なし
+
+### Response
 
 - user情報（ログインしてたら）
-- パフォーマーリスト（近くにいれば... 近く is どういうこと...? ）
+- パフォーマー情報(List)（近くにいれば... 近く is どういうこと...? ）
 
 example:
 
@@ -18,4 +22,15 @@ example:
 
 }
 ```
+
+## /performer/:id
+
+### Request
+
+- `:id`: ビーコンから取れるUUID
+
+### Response
+
+- パフォーマーの情報
+
 
