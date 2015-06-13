@@ -1,5 +1,5 @@
-- top: https://github.com/shumipro/tiptap/wiki/API#top
-- performerid: https://github.com/shumipro/tiptap/wiki/API#performerid
+- [top](https://github.com/shumipro/tiptap/wiki/API#top)
+- [performerid](https://github.com/shumipro/tiptap/wiki/API#performerid)
 
 # top
 
